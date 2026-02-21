@@ -1,0 +1,5 @@
+{
+  "name": "CineMatch AI",
+  "description": "A movie recommendation engine using collaborative filtering to predict user ratings and discover new films.",
+  "requestFramePermissions": []
+}
